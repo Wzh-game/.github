@@ -81,50 +81,6 @@ Our long-term vision is to build a more intelligent game development workflow:
 
 **Browser RPG & 3D Game Experience**
 
-一个持续开发中的浏览器游戏项目，探索 RPG 玩法、角色成长、3D 场景和交互体验。
-
-- 浏览器游戏体验
-- RPG 游戏玩法探索
-- 3D 场景与交互开发
-- 多端适配方向
-
-[进入项目仓库 →](https://github.com/Wzh-game/cession.github.io)
-
-### 🎯 Lianjics
-
-**3D Tactical Shooter Game**
-
-一个持续开发中的战术射击游戏项目，探索 3D 游戏场景、战术玩法和多人游戏体验。
-
-- 3D 游戏场景
-- 战术射击玩法
-- 多人联机功能探索
-- 浏览器游戏交互
-
-[进入项目仓库 →](https://github.com/Wzh-game/Lianjics)
-
----
-
-## 05. Technology | 技术方向
-
-我们关注现代 Web 游戏开发技术与 AI 工具链。
-
-| 技术 | 应用方向 |
-|---|---|
-| HTML5 | 浏览器游戏开发 |
-| CSS3 | 游戏界面与视觉设计 |
-| JavaScript | 游戏逻辑与交互 |
-| TypeScript | 模块化工程开发 |
-| Three.js | 3D 场景与渲染 |
-| WebGL | 实时图形渲染 |
-| WebRTC | 实时通信技术探索 |
-| Physics Simulation | 游戏物理模拟 |
-| AI Models | 智能辅助开发 |
-
-## 06. Development Philosophy | 研发理念
-
-### Innovation First | 创新优先
-
 持续探索 AI 与游戏技术的结合，尝试新的开发模式。
 
 ### Build for Experience | 体验至上
