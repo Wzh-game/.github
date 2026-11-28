@@ -77,7 +77,9 @@ Our long-term vision is to build a more intelligent game development workflow:
 
 这里展示 WZH GAME 组织旗下的游戏研发项目。
 
-### 🎮 Cession
+### 🎮 Lianjics
+
+## 4个游戏
 
 **Browser RPG & 3D Game Experience**
 
